@@ -1,4 +1,4 @@
-# Exercise: Launching a Web Server on EC2
+# Launching a Web Server on EC2
 
 **Goal:** Set up an EC2 instance that will launch a web server and host a website.
 
