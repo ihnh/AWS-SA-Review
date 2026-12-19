@@ -79,8 +79,3 @@ If an object is accessed again, it moves back to the Frequent Access tier.
 - **Lifecycle rules** automate transitions and expiration
 - **Versioning** protects against accidental deletion or overwrite
 - **ACLs disabled** is the recommended modern setting
-
-## Cleanup
-- Empty the bucket (including **all versions**) before deleting it
-- Delete the lifecycle rule and the bucket when finished
-
