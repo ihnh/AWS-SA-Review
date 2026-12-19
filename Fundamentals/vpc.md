@@ -57,8 +57,3 @@ A **VPC** is a logically isolated virtual network inside AWS where you launch yo
 - Security groups are **stateful**; NACLs are **stateless**
 
 
-create a Virtual Private Cloud (VPC) that allows for control over your network configurations, subnets, routing tables, and gateways
-
-<img width="983" height="447" alt="image" src="https://github.com/user-attachments/assets/98362464-61d0-4f6b-9438-3829259d4d5a" />
-
-<img width="1423" height="397" alt="image" src="https://github.com/user-attachments/assets/8ef2488d-7f0e-4614-a239-7c1863fa8922" />
